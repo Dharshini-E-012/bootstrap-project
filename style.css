@@ -1,0 +1,171 @@
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #f8f9fa, #ffffff);
+}
+
+.hero img {
+    border-radius: 50%;
+    border: 5px solid #0d6efd;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hero h1 {
+    font-weight: bold;
+}
+
+.hero h4 {
+    color: #0d6efd;
+}
+
+/* Section Titles */
+section h2 {
+    font-weight: bold;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+section h2::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: #0d6efd;
+    display: block;
+    margin: 10px auto;
+    border-radius: 20px;
+}
+
+/* About */
+.list-group-item {
+    border: none;
+    padding: 15px;
+    font-size: 17px;
+}
+
+/* Skills */
+.badge {
+    transition: 0.3s;
+    cursor: default;
+}
+
+.badge:hover {
+    transform: scale(1.08);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+/* Contact Form */
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 8px rgba(13,110,253,.3);
+}
+
+/* Social Icons */
+.bi-github,
+.bi-linkedin,
+.bi-envelope-fill {
+    font-size: 30px;
+    transition: .3s;
+}
+
+.bi-github:hover {
+    color: #000;
+}
+
+.bi-linkedin:hover {
+    color: #0A66C2;
+}
+
+.bi-envelope-fill:hover {
+    color: #dc3545;
+}
+
+/* Footer */
+footer {
+    background: #212529;
+    color: white;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero img {
+        width: 220px;
+        margin-bottom: 30px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero h4 {
+        font-size: 1.2rem;
+    }
+
+    section {
+        padding: 50px 0;
+    }
+
+}
